@@ -87,6 +87,8 @@ BOARD_SCREWS_AT_H3_H4 = True
 OPENINGS = [
     ("J7 FC aux 4p",       "N",  64.50,  81.13, 1.60,  9.14,  38.59, False),
     ("J3 SX 4p",           "N", 141.96, 158.59, 1.60,  9.14,  38.59, False),
+    # JST SH socket, face 0.7 mm inside the board edge: the relief opens the wall for the plug.
+    ("J23 Qwiic I2C",      "N", 286.31, 292.31, 1.60,  4.55,  43.11, True),
     ("J10 contactor 8p",   "W",  66.77,  98.64, 1.60,  9.14,  44.13, True),
     ("J2 chassis lug",     "S",  69.43,  78.33, 1.60, 11.00, 154.24, False),
     ("J1 power 4p",        "S",  80.60,  97.23, 1.60,  9.14, 159.19, False),
@@ -144,6 +146,7 @@ LABEL_RIGHT = 310.5   # right edge for the east-wall labels
 LABELS = [
     ("FC-AUX-CONTACT", 72.8, 45.5, 0),
     ("SX", 150.3, 45.5, 0),
+    ("I2C", 289.31, 44.7, 0),
     ("SUPERVISOR USB", LABEL_RIGHT - 23.5, 51.57, 0),
     ("BMS USB", LABEL_RIGHT - 13.3, 66.67, 0),
     ("HMI LINK", LABEL_RIGHT - 14.7, 81.79, 0),
